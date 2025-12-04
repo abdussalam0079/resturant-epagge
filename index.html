@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdussalam — Premium Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo"> ABZ <span>Dine</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Luxury Dining</h1>
+            <p>Where fine taste meets a premium atmosphere.</p>
+            <a href="#reservation" class="btn">Book A Table</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2 class="section-title">Our Menu</h2>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <h3>Starters</h3>
+                <ul>
+                    <li><strong>Honey Garlic Wings</strong> — Sweet & smoky flavor</li>
+                    <li><strong>Tomato Basil Soup</strong> — Fresh & creamy</li>
+                    <li><strong>Classic Caesar Salad</strong> — Crisp & refreshing</li>
+                </ul>
+            </div>
+
+            <div class="menu-card">
+                <h3>Main Course</h3>
+                <ul>
+                    <li><strong>Grilled Steak</strong> — Served with garlic butter</li>
+                    <li><strong>Creamy Alfredo Pasta</strong> — Rich & silky sauce</li>
+                    <li><strong>Herb Roasted Chicken</strong> — Tender & juicy</li>
+                </ul>
+            </div>
+
+            <div class="menu-card">
+                <h3>Desserts</h3>
+                <ul>
+                    <li><strong>Molten Lava Cake</strong> — Hot chocolate filling</li>
+                    <li><strong>Cheesecake Delight</strong> — Smooth & rich</li>
+                    <li><strong>Caramel Ice Cream</strong> — Sweet & cold</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation-section">
+        <h2 class="section-title">Reserve Your Table</h2>
+
+        <form id="reservationForm" class="reservation-form">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="date" id="date">
+            <input type="time" id="time">
+            <input type="number" id="people" placeholder="No. of People">
+            <button type="submit" class="btn">Reserve Now</button>
+        </form>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <h2 class="section-title">What Our Customers Say</h2>
+
+        <div class="review-box">
+            <p id="reviewText">“The food was outstanding and the ambiance was perfect!” — Ayesha</p>
+        </div>
+
+        <button id="nextBtn" class="btn small">Next Review</button>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <p><strong>Contact:</strong> 0300-1234567 | Elite Dine Restaurant</p>
+            <p>© 2025 Elite Dine — All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
